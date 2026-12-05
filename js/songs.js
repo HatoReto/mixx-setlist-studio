@@ -69,8 +69,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'roHWN9fL2SM',
+   youtubeUrl: 'https://youtu.be/roHWN9fL2SM?si=MNpVj-HoEC2LNn8D',
    unitMembers: [],
    note: ''
  },
@@ -84,8 +84,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'nWieHUQ_QbY',
+   youtubeUrl: 'https://youtu.be/nWieHUQ_QbY?si=sqJIgWQmU7N6vsWY',
    unitMembers: [],
    note: ''
  },
@@ -99,8 +99,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'zuS4oIxy2iA',
+   youtubeUrl: 'https://youtu.be/zuS4oIxy2iA?si=N6m-kHocroe0H98w',
    unitMembers: [],
    note: ''
  },
@@ -114,14 +114,14 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'H6Uv2xfdo0I',
+   youtubeUrl: 'https://youtu.be/H6Uv2xfdo0I?si=k8aaMFb1Euf6AtLN',
    unitMembers: [],
    note: ''
  },
  {
    id: 'hot-n-unbothered',
-   title: 'Hot ’n Unbothered',
+   title: 'Hot’n Unbothered',
    artist: 'NMIXX',
    release: '',
    year: 2026,
@@ -129,8 +129,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'Ttkuuf4corU',
+   youtubeUrl: 'https://youtu.be/Ttkuuf4corU?si=TUrm7DwhtAsuqZfg',
    unitMembers: [],
    note: ''
  },
@@ -144,8 +144,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'TiTK9siBt0g',
+   youtubeUrl: 'https://youtu.be/TiTK9siBt0g?si=kc0-loVijYU9KSF3',
    unitMembers: [],
    note: ''
  },
@@ -159,8 +159,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: '-SEKt_0pdHM',
+   youtubeUrl: 'https://youtu.be/-SEKt_0pdHM?si=-yZRZJrnoGj2EoeN',
    unitMembers: [],
    note: ''
  },
@@ -174,8 +174,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: '6Ycn9qZK09I',
+   youtubeUrl: 'https://youtu.be/6Ycn9qZK09I?si=DZpd2sb2JJXpJpTi',
    unitMembers: [],
    note: ''
  },
@@ -189,8 +189,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: '8GWbzjE_E7o',
+   youtubeUrl: 'https://youtu.be/8GWbzjE_E7o?si=tI03PacvmQsie0lj',
    unitMembers: [],
    note: ''
  },
@@ -204,8 +204,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'zhvnMYsdY3s',
+   youtubeUrl: 'https://youtu.be/zhvnMYsdY3s?si=mTOw_GGKOswLQUjs',
    unitMembers: [],
    note: ''
  },
@@ -219,8 +219,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'HvbggieqqUk',
+   youtubeUrl: 'https://youtu.be/HvbggieqqUk?si=1J3TRAclUPlhprdt',
    unitMembers: [],
    note: ''
  },
@@ -234,8 +234,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'e7t8JzqVXcs',
+   youtubeUrl: 'https://youtu.be/e7t8JzqVXcs?si=ktz4p7KT09WG3_DK',
    unitMembers: [],
    note: ''
  },
@@ -252,8 +252,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 178,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'aFrQIJ5cbRc',
+   youtubeUrl: 'https://youtu.be/aFrQIJ5cbRc?si=J7KeG7d8Cqo2n5FD',
    unitMembers: [],
    note: ''
  },
@@ -267,8 +267,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP', 'DIGITAL SINGLE'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 184,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'jy0qJC6IbgY',
+   youtubeUrl: 'https://youtu.be/jy0qJC6IbgY?si=CKKBGW5gtg0VXrUS',
    unitMembers: [],
    note: ''
  },
@@ -282,8 +282,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 162,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'm-ds3t1QkKc',
+   youtubeUrl: 'https://youtu.be/m-ds3t1QkKc?si=5ewoNLtPtaitIEoN',
    unitMembers: [],
    note: ''
  },
@@ -297,8 +297,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'Ay8wCtL3b-s',
+   youtubeUrl: 'https://youtu.be/Ay8wCtL3b-s?si=PIpuZWxCcvTUH07e',
    unitMembers: [],
    note: ''
  },
@@ -312,8 +312,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 175,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'qQhEwaHszKo',
+   youtubeUrl: 'https://youtu.be/qQhEwaHszKo?si=hZ_GGN3oWsftjF0f',
    unitMembers: [],
    note: ''
  },
@@ -327,8 +327,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 196,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'JLUqbQJswyA',
+   youtubeUrl: 'https://youtu.be/JLUqbQJswyA?si=tAjs1qMiyGILuzyl',
    unitMembers: [],
    note: ''
  },
@@ -345,14 +345,14 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 167,
-   youtubeId: 'a0f8l1G5Y8M',
-   youtubeUrl: 'https://www.youtube.com/watch?v=a0f8l1G5Y8M',
+   youtubeId: '_Q8Jskeps9w',
+   youtubeUrl: 'https://youtu.be/_Q8Jskeps9w?si=fXY7ND6PJRkL7zQ6',
    unitMembers: [],
    note: ''
  },
  {
    id: 'sickuhh',
-   title: 'SICKUHH (feat. Kid Milli)',
+   title: 'SICKUHH',
    artist: 'NMIXX',
    release: 'Fe3O4: STICK OUT',
    year: 2024,
@@ -360,8 +360,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 155,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'auLcAboA-eE',
+   youtubeUrl: 'https://youtu.be/auLcAboA-eE?si=kIu8pXd1uZtxZBm9',
    unitMembers: [],
    note: ''
  },
@@ -375,14 +375,14 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 173,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'PtL6nkdYQtQ',
+   youtubeUrl: 'https://youtu.be/PtL6nkdYQtQ?si=MoidRVINqA0e38vZ',
    unitMembers: [],
    note: ''
  },
  {
    id: 'beat-beat',
-   title: 'BEAT BEAT',
+   title: 'BEATBEAT',
    artist: 'NMIXX',
    release: 'Fe3O4: STICK OUT',
    year: 2024,
@@ -390,8 +390,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 163,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'VBIDBjBoD8I',
+   youtubeUrl: 'https://youtu.be/VBIDBjBoD8I?si=bYnpXg60kKnDcz3W',
    unitMembers: [],
    note: ''
  },
@@ -405,8 +405,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 186,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'N5C8ofAOLiM',
+   youtubeUrl: 'https://youtu.be/N5C8ofAOLiM?si=T2bQDMPvEf-miXgy',
    unitMembers: [],
    note: ''
  },
@@ -420,8 +420,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 188,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'zhrT1cmQ9zA',
+   youtubeUrl: 'https://youtu.be/zhrT1cmQ9zA?si=SRJufH5IMLI6_0ph',
    unitMembers: [],
    note: ''
  },
@@ -435,8 +435,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 176,
-   youtubeId: 'j1V9H0cD5fA',
-   youtubeUrl: 'https://www.youtube.com/watch?v=j1V9H0cD5fA',
+   youtubeId: '7UecFm_bSTU',
+   youtubeUrl: 'https://youtu.be/7UecFm_bSTU?si=hPcxngMiunc79iN7',
    unitMembers: [],
    note: ''
  },
@@ -450,8 +450,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP', 'DIGITAL SINGLE'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 179,
-   youtubeId: 'j2s2G9gE3p8',
-   youtubeUrl: 'https://www.youtube.com/watch?v=j2s2G9gE3p8',
+   youtubeId: 'MMtRxcy8PX0',
+   youtubeUrl: 'https://youtu.be/MMtRxcy8PX0?si=p4RtKLArCJmKZDmU',
    unitMembers: [],
    note: ''
  },
@@ -465,8 +465,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 194,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'j6tKIdt9K9M',
+   youtubeUrl: 'https://youtu.be/j6tKIdt9K9M?si=BwxShlwl1LIhyJPC',
    unitMembers: [],
    note: ''
  },
@@ -480,8 +480,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 166,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'h-7ag-IkUdE',
+   youtubeUrl: 'https://youtu.be/h-7ag-IkUdE?si=B28nZG4l3rBHPqAm',
    unitMembers: [],
    note: ''
  },
@@ -495,8 +495,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 182,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'v7rfkLyeTzs',
+   youtubeUrl: 'https://youtu.be/v7rfkLyeTzs?si=WdBoJQqTU8_vvt2l',
    unitMembers: [],
    note: ''
  },
@@ -510,8 +510,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 164,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'FjMmFPLpScU',
+   youtubeUrl: 'https://youtu.be/FjMmFPLpScU?si=bkLF3sX1HUUeFoFd',
    unitMembers: [],
    note: ''
  },
@@ -525,8 +525,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 171,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'M8iMREaObhM',
+   youtubeUrl: 'https://youtu.be/M8iMREaObhM?si=lu5KmWXx7Kofzohv',
    unitMembers: [],
    note: ''
  },
@@ -543,8 +543,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP', 'DIGITAL SINGLE'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 175,
-   youtubeId: '77s_RD0JgO8',
-   youtubeUrl: 'https://www.youtube.com/watch?v=77s_RD0JgO8',
+   youtubeId: '5eh6Vj_vVg4',
+   youtubeUrl: 'https://youtu.be/5eh6Vj_vVg4?si=wjhZg74vdb7tEkpO',
    unitMembers: [],
    note: ''
  },
@@ -558,8 +558,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 168,
-   youtubeId: 'EDYoNabDpmQ',
-   youtubeUrl: 'https://www.youtube.com/watch?v=EDYoNabDpmQ',
+   youtubeId: 'EDnwWcFpObo',
+   youtubeUrl: 'https://youtu.be/EDnwWcFpObo?si=J72GiPEhp4vcQ4uV',
    unitMembers: [],
    note: ''
  },
@@ -573,8 +573,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 177,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'lH_n29wkT_4',
+   youtubeUrl: 'https://youtu.be/lH_n29wkT_4?si=6eOCw11mBsS7C1Je',
    unitMembers: [],
    note: ''
  },
@@ -588,8 +588,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 161,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: '10rFWzIFVMc',
+   youtubeUrl: 'https://youtu.be/10rFWzIFVMc?si=VfxVDDsdLwEJIeCK',
    unitMembers: [],
    note: ''
  },
@@ -603,8 +603,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 158,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: '4q3JKyLc4xA',
+   youtubeUrl: 'https://youtu.be/4q3JKyLc4xA?si=90Y4-JShjjl5zJ-n',
    unitMembers: [],
    note: ''
  },
@@ -618,8 +618,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 189,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'WY9DAofy0QI',
+   youtubeUrl: 'https://youtu.be/WY9DAofy0QI?si=HxATZVzjufQtPRGL',
    unitMembers: [],
    note: ''
  },
@@ -633,8 +633,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 172,
-   youtubeId: 'i95k51K6r1A',
-   youtubeUrl: 'https://www.youtube.com/watch?v=i95k51K6r1A',
+   youtubeId: 'Rd2wppggYxo',
+   youtubeUrl: 'https://youtu.be/Rd2wppggYxo?si=jbh5ocjd4otzWrKB',
    unitMembers: [],
    note: ''
  },
@@ -648,8 +648,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP', 'DIGITAL SINGLE'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 185,
-   youtubeId: '2z7f8-0cN2o',
-   youtubeUrl: 'https://www.youtube.com/watch?v=2z7f8-0cN2o',
+   youtubeId: 'fqBAzCH4-9g',
+   youtubeUrl: 'https://youtu.be/fqBAzCH4-9g?si=1CM4eJuikcvHI9wi',
    unitMembers: [],
    note: ''
  },
@@ -667,7 +667,7 @@ export const SONGS_DATA = [
    kind: 'OFFICIAL RELEASE',
    durationSec: 176,
    youtubeId: '3GWscde8rM8',
-   youtubeUrl: 'https://www.youtube.com/watch?v=3GWscde8rM8',
+   youtubeUrl: 'https://youtu.be/3GWscde8rM8?si=P1x7IRF3EfGureBe',
    unitMembers: [],
    note: ''
  },
@@ -681,8 +681,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 170,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'kY1zVcDhUSU',
+   youtubeUrl: 'https://youtu.be/kY1zVcDhUSU?si=bjUK6Z3Q0bUaFEic',
    unitMembers: [],
    note: ''
  },
@@ -696,8 +696,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 165,
-   youtubeId: 'p1DO6-0i6mE',
-   youtubeUrl: 'https://www.youtube.com/watch?v=p1DO6-0i6mE',
+   youtubeId: 'p1bjnyDqI9k',
+   youtubeUrl: 'https://youtu.be/p1bjnyDqI9k?si=QZ4NW3uXg9N-jHi',
    unitMembers: [],
    note: ''
  },
@@ -711,8 +711,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 174,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: '4wKU9oIXnTI',
+   youtubeUrl: 'https://youtu.be/4wKU9oIXnTI?si=LEjBL4yD11GH98HW',
    unitMembers: [],
    note: ''
  },
@@ -726,8 +726,8 @@ export const SONGS_DATA = [
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'kBwikDvbRbI',
+   youtubeUrl: 'https://youtu.be/kBwikDvbRbI?si=RyTjOiPJkaTNlfmm',
    unitMembers: [],
    note: ''
  },
@@ -744,8 +744,8 @@ export const SONGS_DATA = [
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 181,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'EmeW6li6bbo',
+   youtubeUrl: 'https://youtu.be/EmeW6li6bbo?si=LKgr7gjJ36ig9CUq',
    unitMembers: [],
    note: ''
  },
@@ -759,8 +759,8 @@ export const SONGS_DATA = [
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 169,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'RblIsNFR1j4',
+   youtubeUrl: 'https://youtu.be/RblIsNFR1j4?si=AVTRZUXu4ZWPz5qM',
    unitMembers: [],
    note: ''
  },
@@ -774,8 +774,8 @@ export const SONGS_DATA = [
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'dgeH9vxwYss',
+   youtubeUrl: 'https://youtu.be/dgeH9vxwYss?si=lguguT2YG47vR8Qs',
    unitMembers: [],
    note: ''
  },
@@ -789,8 +789,8 @@ export const SONGS_DATA = [
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'y4LlcShv9xs',
+   youtubeUrl: 'https://youtu.be/y4LlcShv9xs?si=Ne5y8V-mzKD-LSKM',
    unitMembers: [],
    note: ''
  },
@@ -804,8 +804,8 @@ export const SONGS_DATA = [
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'Ns0S-fnoBYQ',
+   youtubeUrl: 'https://youtu.be/Ns0S-fnoBYQ?si=aalwUHq8mVxFgGZx',
    unitMembers: [],
    note: ''
  },
@@ -819,8 +819,8 @@ export const SONGS_DATA = [
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'O4Sp0fxR_pE',
+   youtubeUrl: 'https://youtu.be/O4Sp0fxR_pE?si=cIif2erKrs_X0EbF',
    unitMembers: [],
    note: ''
  },
@@ -834,8 +834,8 @@ export const SONGS_DATA = [
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'htpM–gDJEw',
+   youtubeUrl: 'https://youtu.be/htpM–gDJEw?si=Tvn5Wznz7murJChj',
    unitMembers: [],
    note: ''
  },
@@ -849,8 +849,8 @@ export const SONGS_DATA = [
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 177,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'sdDY6tSJjFg',
+   youtubeUrl: 'https://youtu.be/sdDY6tSJjFg?si=7oWs_YoFJOO_KS_u',
    unitMembers: [],
    note: ''
  },
@@ -864,8 +864,8 @@ export const SONGS_DATA = [
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 174,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'gUSdNGgO7wE',
+   youtubeUrl: 'https://youtu.be/gUSdNGgO7wE?si=xdC-5TXwJTraYUP-',
    unitMembers: [],
    note: ''
  },
@@ -879,8 +879,8 @@ export const SONGS_DATA = [
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'GrrMUB9D12g',
+   youtubeUrl: 'https://youtu.be/GrrMUB9D12g?si=hx7laoAhirz-ODZ2',
    unitMembers: [],
    note: ''
  },
@@ -894,8 +894,8 @@ export const SONGS_DATA = [
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'zlLhL2Lgc-8',
+   youtubeUrl: 'https://youtu.be/zlLhL2Lgc-8?si=IrKduNtAvcy4Y8Ja',
    unitMembers: [],
    note: ''
  },
@@ -909,8 +909,8 @@ export const SONGS_DATA = [
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'Ws7qykbmAN8',
+   youtubeUrl: 'https://youtu.be/Ws7qykbmAN8?si=nsa-W6khImsZrwo2',
    unitMembers: [],
    note: ''
  },
@@ -927,8 +927,8 @@ export const SONGS_DATA = [
    categories: ['NMIXX (JP)'],
    kind: 'NMIXX (JP)',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'HH26R9NhT8Y',
+   youtubeUrl: 'https://youtu.be/HH26R9NhT8Y?si=UsPMLrWsIGKE-SMu',
    unitMembers: [],
    note: ''
  },
@@ -987,8 +987,8 @@ export const SONGS_DATA = [
    categories: ['NMIXX (JP)'],
    kind: 'NMIXX (JP)',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'gn0DzptYkp0',
+   youtubeUrl: 'https://youtu.be/gn0DzptYkp0?si=T378nROKy8TG1xaP',
    unitMembers: [],
    note: ''
  },
@@ -1022,8 +1022,8 @@ export const SONGS_DATA = [
    categories: ['DIGITAL SINGLE'],
    kind: 'DIGITAL SINGLE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'Jahnd-HwZUY',
+   youtubeUrl: 'https://youtu.be/Jahnd-HwZUY?si=xE5_-jUMyZh8L55q',
    unitMembers: [],
    note: ''
  },
@@ -1037,8 +1037,8 @@ export const SONGS_DATA = [
    categories: ['DIGITAL SINGLE', 'COLLABORATION'],
    kind: 'DIGITAL SINGLE',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: '1tkjwhhYIFU',
+   youtubeUrl: 'https://youtu.be/1tkjwhhYIFU?si=J7FRHuq-G-LNl7I0',
    unitMembers: [],
    note: ''
  },
@@ -1055,8 +1055,8 @@ export const SONGS_DATA = [
    categories: ['OST'],
    kind: 'OST',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'xBrrdxtyWHw',
+   youtubeUrl: 'https://youtu.be/xBrrdxtyWHw?si=mUbRYYZpKEAx-8MI',
    unitMembers: [],
    note: ''
  },
@@ -1070,23 +1070,8 @@ export const SONGS_DATA = [
    categories: ['OST'],
    kind: 'OST',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
-   unitMembers: [],
-   note: ''
- },
- {
-   id: 'the-moment',
-   title: 'The Moment',
-   artist: 'NMIXX',
-   release: 'OST',
-   year: null,
-   category: 'OST',
-   categories: ['OST'],
-   kind: 'OST',
-   durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: '0T8d3pRjmi4',
+   youtubeUrl: 'https://youtu.be/0T8d3pRjmi4?si=C3aLnjBX56FDHy_H',
    unitMembers: [],
    note: ''
  },
@@ -1100,23 +1085,8 @@ export const SONGS_DATA = [
    categories: ['OST'],
    kind: 'OST',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
-   unitMembers: [],
-   note: ''
- },
- {
-   id: 'ridin-prod-the-hub',
-   title: 'Ridin’ (Prod. THE HUB)',
-   artist: 'NMIXX',
-   release: 'OST',
-   year: null,
-   category: 'OST',
-   categories: ['OST'],
-   kind: 'OST',
-   durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: '8v5QnIDKFkU',
+   youtubeUrl: 'https://youtu.be/8v5QnIDKFkU?si=ZC-9CqCD5_xzgmSX',
    unitMembers: [],
    note: ''
  },
@@ -1130,8 +1100,8 @@ export const SONGS_DATA = [
    categories: ['OST'],
    kind: 'OST',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: '09JgSS7KZ0s',
+   youtubeUrl: 'https://youtu.be/09JgSS7KZ0s?si=YZw7ZmEcEVo9Is2m',
    unitMembers: [],
    note: ''
  },
@@ -1145,8 +1115,8 @@ export const SONGS_DATA = [
    categories: ['OST', 'COLLABORATION'],
    kind: 'OST',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'eJd4ii5avNw',
+   youtubeUrl: 'https://youtu.be/eJd4ii5avNw?si=iXIG_EPEQ3RVrfm_',
    unitMembers: [],
    note: ''
  },
@@ -1165,8 +1135,8 @@ export const SONGS_DATA = [
    categories: ['COLLABORATION'],
    kind: 'COLLABORATION',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 't6bBDAlpQZs',
+   youtubeUrl: 'https://youtu.be/t6bBDAlpQZs?si=7i07H3xMNNvN0Ac8',
    unitMembers: [],
    note: ''
  },
@@ -1180,8 +1150,8 @@ export const SONGS_DATA = [
    categories: ['COLLABORATION'],
    kind: 'COLLABORATION',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'vrTXxFgDAm0',
+   youtubeUrl: 'https://youtu.be/vrTXxFgDAm0?si=dsxuLnsIiFK9vr_4',
    unitMembers: [],
    note: ''
  },
@@ -1195,8 +1165,8 @@ export const SONGS_DATA = [
    categories: ['COLLABORATION'],
    kind: 'COLLABORATION',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: '0zgJgsbcAN8',
+   youtubeUrl: 'https://youtu.be/0zgJgsbcAN8?si=YUPNCH1y4XEZUMbr',
    unitMembers: [],
    note: ''
  },
@@ -1213,8 +1183,8 @@ export const SONGS_DATA = [
    categories: ['COVER SONG'],
    kind: 'COVER SONG',
    durationSec: 192,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'oiSmwzPZOOo',
+   youtubeUrl: 'https://youtu.be/oiSmwzPZOOo?si=6i10P0sOQYeVvc3X',
    unitMembers: [],
    note: ''
  },
@@ -1243,8 +1213,8 @@ export const SONGS_DATA = [
    categories: ['COVER SONG'],
    kind: 'COVER SONG',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'bEOgUxpwskI',
+   youtubeUrl: 'https://youtu.be/bEOgUxpwskI?si=Nfi1EQ_PQeJZ0F3d',
    unitMembers: [],
    note: ''
  },
@@ -1258,8 +1228,8 @@ export const SONGS_DATA = [
    categories: ['COVER SONG'],
    kind: 'COVER SONG',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'd2heDnR3sjc',
+   youtubeUrl: 'https://youtu.be/d2heDnR3sjc?si=J5F-2rD2FxVvr1Yv',
    unitMembers: [],
    note: ''
  },
@@ -1276,8 +1246,8 @@ export const SONGS_DATA = [
    categories: ['UNIT SONG'],
    kind: 'UNIT SONG',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'H6Uv2xfdo0I',
+   youtubeUrl: 'https://youtu.be/H6Uv2xfdo0I?si=UDY_o2U7C_v6fl9W',
    unitMembers: ['LILY', 'HAEWON'],
    note: 'Unit: LILY, HAEWON'
  },
@@ -1291,8 +1261,8 @@ export const SONGS_DATA = [
    categories: ['UNIT SONG'],
    kind: 'UNIT SONG',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'Ttkuuf4corU',
+   youtubeUrl: 'https://youtu.be/Ttkuuf4corU?si=Co8iBXlMdE11dISR',
    unitMembers: ['SULLYOON', 'BAE'],
    note: 'Unit: SULLYOON, BAE'
  },
@@ -1306,8 +1276,8 @@ export const SONGS_DATA = [
    categories: ['UNIT SONG'],
    kind: 'UNIT SONG',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'TiTK9siBt0g',
+   youtubeUrl: 'https://youtu.be/TiTK9siBt0g?si=A-OdAoBKl17tgSXC',
    unitMembers: ['JIWOO', 'KYUJIN'],
    note: 'Unit: JIWOO, KYUJIN'
  },
@@ -1321,8 +1291,8 @@ export const SONGS_DATA = [
    categories: ['UNIT SONG'],
    kind: 'UNIT SONG',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: '2MXDTS35Kss',
+   youtubeUrl: 'https://youtu.be/2MXDTS35Kss?si=rYBBO1mZZ83BUESY',
    unitMembers: ['LILY', 'SULLYOON'],
    note: 'Unit: LILY, SULLYOON'
  },
@@ -1336,43 +1306,10 @@ export const SONGS_DATA = [
    categories: ['UNIT SONG'],
    kind: 'UNIT SONG',
    durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
+   youtubeId: 'YR7EOzMZt1w',
+   youtubeUrl: 'https://youtu.be/YR7EOzMZt1w?si=XsxQdktki7dptAM_',
    unitMembers: ['LILY', 'JIWOO', 'KYUJIN'],
    note: 'Unit: LILY, JIWOO, KYUJIN'
- },
- // =========================================
- // ⑨ SPECIAL / REMIX / OTHER
- // =========================================
- {
-   id: 'blue-valentine-mixx-ver',
-   title: 'Blue Valentine (MIXX Ver.)',
-   artist: 'NMIXX',
-   release: 'Special / Remix / Other',
-   year: 2025,
-   category: 'SPECIAL / REMIX / OTHER',
-   categories: ['SPECIAL / REMIX / OTHER'],
-   kind: 'SPECIAL / REMIX / OTHER',
-   durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
-   unitMembers: [],
-   note: ''
- },
- {
-   id: 'feifei-instrumental',
-   title: 'FEIFEI (Instrumental)',
-   artist: 'NMIXX',
-   release: 'Special / Remix / Other',
-   year: null,
-   category: 'SPECIAL / REMIX / OTHER',
-   categories: ['SPECIAL / REMIX / OTHER'],
-   kind: 'SPECIAL / REMIX / OTHER',
-   durationSec: 0,
-   youtubeId: '',
-   youtubeUrl: '',
-   unitMembers: [],
-   note: ''
  }
 ];
 const VALID_KINDS = new Set(SONG_KIND_OPTIONS.map((k) => k.value));
@@ -1428,10 +1365,6 @@ export function buildYouTubeWatchOrSearchUrl(song) {
  if (!song || typeof song !== 'object') {
    return 'https://www.youtube.com/results?search_query=NMIXX';
  }
- const videoId = extractYouTubeVideoId(song.youtubeId || song.youtubeUrl || '');
- if (videoId) {
-   return `https://www.youtube.com/watch?v=${encodeURIComponent(videoId)}`;
- }
  const rawUrl = String(song.youtubeUrl || '').trim();
  if (rawUrl) {
    try {
@@ -1440,8 +1373,12 @@ export function buildYouTubeWatchOrSearchUrl(song) {
        return parsed.href;
      }
    } catch (_) {
-     // 不正URLは検索リンクへフォールバック
+     // 不正URLは動画IDまたは検索リンクへフォールバック
    }
+ }
+ const videoId = extractYouTubeVideoId(song.youtubeId || '');
+ if (videoId) {
+   return `https://www.youtube.com/watch?v=${encodeURIComponent(videoId)}`;
  }
  const title = String(song.title || '').trim();
  const query = title ? `NMIXX ${title}` : 'NMIXX';
