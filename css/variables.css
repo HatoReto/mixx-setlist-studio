@@ -1,0 +1,48 @@
+/* =========================================
+  MIXX SETLIST STUDIO - デザイン変数定義
+  テーマ: 海・透明感・近未来・クリーン（白×水色基調）
+========================================= */
+:root {
+ /* ブランド＆アクセントカラー（水色基調） */
+ --ui-primary: #55C9E8;
+ --ui-primary-hover: #3AB8DC;
+ --ui-accent: #168EBC;
+ --ui-dark: #102D40;
+ --ui-light-blue: #DDF6FC;
+ --ui-sub: #8DDAEE;
+ /* ニュートラル＆サーフェスカラー */
+ --ui-bg-base: #F4FBFE;
+ --ui-bg-white: #FFFFFF;
+ --ui-glass-bg: rgba(255, 255, 255, 0.72);
+ --ui-glass-border: rgba(85, 201, 232, 0.28);
+ --ui-text-main: #102D40;
+ --ui-text-muted: #4A6B82;
+ --ui-text-inverse: #FFFFFF;
+ /* グラデーション */
+ --ui-gradient-ocean: linear-gradient(135deg, #55C9E8 0%, #168EBC 100%);
+ --ui-gradient-hero-soft: linear-gradient(180deg, rgba(221, 246, 252, 0.65) 0%, rgba(244, 251, 254, 0) 100%);
+ /* フォントファミリー */
+ --font-en: 'Montserrat', 'Inter', sans-serif;
+ --font-ja: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+ /* ポスター要素向けフォントプリセット（日本語・韓国語・英語フォールバック対応） */
+ --poster-font-modern: 'Montserrat', 'Noto Sans JP', 'Noto Sans KR', sans-serif;
+ --poster-font-gothic: 'Noto Sans JP', 'Noto Sans KR', 'Inter', sans-serif;
+ --poster-font-elegant: 'Cormorant Garamond', 'Shippori Mincho', 'Noto Serif KR', serif;
+ --poster-font-future: 'Orbitron', 'Zen Kaku Gothic New', 'Noto Sans KR', sans-serif;
+ --poster-font-impact: 'Anton', 'Dela Gothic One', 'Black Han Sans', sans-serif;
+ --poster-font-handwriting: 'Caveat', 'Yomogi', 'Gaegu', cursive;
+ /* レイアウト＆サイズ */
+ --container-max: 1240px;
+ --header-height: 72px;
+ --radius-sm: 8px;
+ --radius-md: 14px;
+ --radius-lg: 20px;
+ --radius-full: 9999px;
+ /* シャドウ（水色系の柔らかな光彩） */
+ --ui-shadow-sm: 0 4px 14px rgba(16, 45, 64, 0.05);
+ --ui-shadow-md: 0 10px 28px rgba(22, 142, 188, 0.10);
+ --ui-shadow-lg: 0 20px 44px rgba(16, 45, 64, 0.14);
+ /* トランジション */
+ --transition-fast: 0.18s ease;
+ --transition-smooth: 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
