@@ -1,6 +1,7 @@
 /**
 * MIXX SETLIST STUDIO - NMIXX 楽曲カタログデータ
 * 制作者（HatoReto）管理用の独立マスターデータ
+* ※ 再生時間（durationSec）は確認済みの正確な秒数のみ設定し、未確認は 0（推測禁止）
 */
 export const SONG_CATEGORIES = [
  'SINGLE / EP',
@@ -251,7 +252,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 178,
+   durationSec: 0,
    youtubeId: 'aFrQIJ5cbRc',
    youtubeUrl: 'https://youtu.be/aFrQIJ5cbRc?si=J7KeG7d8Cqo2n5FD',
    unitMembers: [],
@@ -266,7 +267,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP', 'DIGITAL SINGLE'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 184,
+   durationSec: 0,
    youtubeId: 'jy0qJC6IbgY',
    youtubeUrl: 'https://youtu.be/jy0qJC6IbgY?si=CKKBGW5gtg0VXrUS',
    unitMembers: [],
@@ -281,7 +282,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 162,
+   durationSec: 0,
    youtubeId: 'm-ds3t1QkKc',
    youtubeUrl: 'https://youtu.be/m-ds3t1QkKc?si=5ewoNLtPtaitIEoN',
    unitMembers: [],
@@ -311,7 +312,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 175,
+   durationSec: 0,
    youtubeId: 'qQhEwaHszKo',
    youtubeUrl: 'https://youtu.be/qQhEwaHszKo?si=hZ_GGN3oWsftjF0f',
    unitMembers: [],
@@ -326,7 +327,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 196,
+   durationSec: 0,
    youtubeId: 'JLUqbQJswyA',
    youtubeUrl: 'https://youtu.be/JLUqbQJswyA?si=tAjs1qMiyGILuzyl',
    unitMembers: [],
@@ -344,7 +345,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 167,
+   durationSec: 0,
    youtubeId: '_Q8Jskeps9w',
    youtubeUrl: 'https://youtu.be/_Q8Jskeps9w?si=fXY7ND6PJRkL7zQ6',
    unitMembers: [],
@@ -359,7 +360,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 155,
+   durationSec: 0,
    youtubeId: 'auLcAboA-eE',
    youtubeUrl: 'https://youtu.be/auLcAboA-eE?si=kIu8pXd1uZtxZBm9',
    unitMembers: [],
@@ -374,7 +375,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 173,
+   durationSec: 0,
    youtubeId: 'PtL6nkdYQtQ',
    youtubeUrl: 'https://youtu.be/PtL6nkdYQtQ?si=MoidRVINqA0e38vZ',
    unitMembers: [],
@@ -389,7 +390,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 163,
+   durationSec: 0,
    youtubeId: 'VBIDBjBoD8I',
    youtubeUrl: 'https://youtu.be/VBIDBjBoD8I?si=bYnpXg60kKnDcz3W',
    unitMembers: [],
@@ -404,7 +405,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 186,
+   durationSec: 0,
    youtubeId: 'N5C8ofAOLiM',
    youtubeUrl: 'https://youtu.be/N5C8ofAOLiM?si=T2bQDMPvEf-miXgy',
    unitMembers: [],
@@ -419,7 +420,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 188,
+   durationSec: 0,
    youtubeId: 'zhrT1cmQ9zA',
    youtubeUrl: 'https://youtu.be/zhrT1cmQ9zA?si=SRJufH5IMLI6_0ph',
    unitMembers: [],
@@ -434,7 +435,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 176,
+   durationSec: 0,
    youtubeId: '7UecFm_bSTU',
    youtubeUrl: 'https://youtu.be/7UecFm_bSTU?si=hPcxngMiunc79iN7',
    unitMembers: [],
@@ -449,7 +450,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP', 'DIGITAL SINGLE'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 179,
+   durationSec: 0,
    youtubeId: 'MMtRxcy8PX0',
    youtubeUrl: 'https://youtu.be/MMtRxcy8PX0?si=p4RtKLArCJmKZDmU',
    unitMembers: [],
@@ -464,7 +465,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 194,
+   durationSec: 0,
    youtubeId: 'j6tKIdt9K9M',
    youtubeUrl: 'https://youtu.be/j6tKIdt9K9M?si=BwxShlwl1LIhyJPC',
    unitMembers: [],
@@ -479,7 +480,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 166,
+   durationSec: 0,
    youtubeId: 'h-7ag-IkUdE',
    youtubeUrl: 'https://youtu.be/h-7ag-IkUdE?si=B28nZG4l3rBHPqAm',
    unitMembers: [],
@@ -494,7 +495,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 182,
+   durationSec: 0,
    youtubeId: 'v7rfkLyeTzs',
    youtubeUrl: 'https://youtu.be/v7rfkLyeTzs?si=WdBoJQqTU8_vvt2l',
    unitMembers: [],
@@ -509,7 +510,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 164,
+   durationSec: 0,
    youtubeId: 'FjMmFPLpScU',
    youtubeUrl: 'https://youtu.be/FjMmFPLpScU?si=bkLF3sX1HUUeFoFd',
    unitMembers: [],
@@ -524,7 +525,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 171,
+   durationSec: 0,
    youtubeId: 'M8iMREaObhM',
    youtubeUrl: 'https://youtu.be/M8iMREaObhM?si=lu5KmWXx7Kofzohv',
    unitMembers: [],
@@ -542,7 +543,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP', 'DIGITAL SINGLE'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 175,
+   durationSec: 0,
    youtubeId: '5eh6Vj_vVg4',
    youtubeUrl: 'https://youtu.be/5eh6Vj_vVg4?si=wjhZg74vdb7tEkpO',
    unitMembers: [],
@@ -557,7 +558,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 168,
+   durationSec: 0,
    youtubeId: 'EDnwWcFpObo',
    youtubeUrl: 'https://youtu.be/EDnwWcFpObo?si=J72GiPEhp4vcQ4uV',
    unitMembers: [],
@@ -572,7 +573,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 177,
+   durationSec: 0,
    youtubeId: 'lH_n29wkT_4',
    youtubeUrl: 'https://youtu.be/lH_n29wkT_4?si=6eOCw11mBsS7C1Je',
    unitMembers: [],
@@ -587,7 +588,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 161,
+   durationSec: 0,
    youtubeId: '10rFWzIFVMc',
    youtubeUrl: 'https://youtu.be/10rFWzIFVMc?si=VfxVDDsdLwEJIeCK',
    unitMembers: [],
@@ -602,7 +603,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 158,
+   durationSec: 0,
    youtubeId: '4q3JKyLc4xA',
    youtubeUrl: 'https://youtu.be/4q3JKyLc4xA?si=90Y4-JShjjl5zJ-n',
    unitMembers: [],
@@ -617,7 +618,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 189,
+   durationSec: 0,
    youtubeId: 'WY9DAofy0QI',
    youtubeUrl: 'https://youtu.be/WY9DAofy0QI?si=HxATZVzjufQtPRGL',
    unitMembers: [],
@@ -632,7 +633,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 172,
+   durationSec: 0,
    youtubeId: 'Rd2wppggYxo',
    youtubeUrl: 'https://youtu.be/Rd2wppggYxo?si=jbh5ocjd4otzWrKB',
    unitMembers: [],
@@ -647,7 +648,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP', 'DIGITAL SINGLE'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 185,
+   durationSec: 0,
    youtubeId: 'fqBAzCH4-9g',
    youtubeUrl: 'https://youtu.be/fqBAzCH4-9g?si=1CM4eJuikcvHI9wi',
    unitMembers: [],
@@ -665,7 +666,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 176,
+   durationSec: 0,
    youtubeId: '3GWscde8rM8',
    youtubeUrl: 'https://youtu.be/3GWscde8rM8?si=P1x7IRF3EfGureBe',
    unitMembers: [],
@@ -680,7 +681,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 170,
+   durationSec: 0,
    youtubeId: 'kY1zVcDhUSU',
    youtubeUrl: 'https://youtu.be/kY1zVcDhUSU?si=bjUK6Z3Q0bUaFEic',
    unitMembers: [],
@@ -695,7 +696,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 165,
+   durationSec: 0,
    youtubeId: 'p1bjnyDqI9k',
    youtubeUrl: 'https://youtu.be/p1bjnyDqI9k?si=QZ4NW3uXg9N-jHi',
    unitMembers: [],
@@ -710,7 +711,7 @@ export const SONGS_DATA = [
    category: 'SINGLE / EP',
    categories: ['SINGLE / EP'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 174,
+   durationSec: 0,
    youtubeId: '4wKU9oIXnTI',
    youtubeUrl: 'https://youtu.be/4wKU9oIXnTI?si=LEjBL4yD11GH98HW',
    unitMembers: [],
@@ -743,7 +744,7 @@ export const SONGS_DATA = [
    category: 'ALBUM',
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 181,
+   durationSec: 0,
    youtubeId: 'EmeW6li6bbo',
    youtubeUrl: 'https://youtu.be/EmeW6li6bbo?si=LKgr7gjJ36ig9CUq',
    unitMembers: [],
@@ -758,7 +759,7 @@ export const SONGS_DATA = [
    category: 'ALBUM',
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 169,
+   durationSec: 0,
    youtubeId: 'RblIsNFR1j4',
    youtubeUrl: 'https://youtu.be/RblIsNFR1j4?si=AVTRZUXu4ZWPz5qM',
    unitMembers: [],
@@ -848,7 +849,7 @@ export const SONGS_DATA = [
    category: 'ALBUM',
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 177,
+   durationSec: 0,
    youtubeId: 'sdDY6tSJjFg',
    youtubeUrl: 'https://youtu.be/sdDY6tSJjFg?si=7oWs_YoFJOO_KS_u',
    unitMembers: [],
@@ -863,7 +864,7 @@ export const SONGS_DATA = [
    category: 'ALBUM',
    categories: ['ALBUM'],
    kind: 'OFFICIAL RELEASE',
-   durationSec: 174,
+   durationSec: 0,
    youtubeId: 'gUSdNGgO7wE',
    youtubeUrl: 'https://youtu.be/gUSdNGgO7wE?si=xdC-5TXwJTraYUP-',
    unitMembers: [],
@@ -916,6 +917,7 @@ export const SONGS_DATA = [
  },
  // =========================================
  // ③ NMIXX (JP)
+ // ※ 優先順位: ①JP動画時間 → ②元楽曲時間 → ③未設定(0)
  // =========================================
  {
    id: 'oo-jp',
@@ -930,7 +932,7 @@ export const SONGS_DATA = [
    youtubeId: 'HH26R9NhT8Y',
    youtubeUrl: 'https://youtu.be/HH26R9NhT8Y?si=UsPMLrWsIGKE-SMu',
    unitMembers: [],
-   note: ''
+   note: 'Original ref: O.O'
  },
  {
    id: 'love-me-like-this-jp',
@@ -945,7 +947,7 @@ export const SONGS_DATA = [
    youtubeId: '',
    youtubeUrl: '',
    unitMembers: [],
-   note: ''
+   note: 'Original ref: Love Me Like This'
  },
  {
    id: 'dash-jp',
@@ -960,7 +962,7 @@ export const SONGS_DATA = [
    youtubeId: '',
    youtubeUrl: '',
    unitMembers: [],
-   note: ''
+   note: 'Original ref: DASH'
  },
  {
    id: 'know-about-me-jp',
@@ -975,7 +977,7 @@ export const SONGS_DATA = [
    youtubeId: '',
    youtubeUrl: '',
    unitMembers: [],
-   note: ''
+   note: 'Original ref: KNOW ABOUT ME'
  },
  {
    id: 'blue-valentine-jp',
@@ -990,7 +992,7 @@ export const SONGS_DATA = [
    youtubeId: 'gn0DzptYkp0',
    youtubeUrl: 'https://youtu.be/gn0DzptYkp0?si=T378nROKy8TG1xaP',
    unitMembers: [],
-   note: ''
+   note: 'Original ref: Blue Valentine'
  },
  {
    id: 'birthday-wish-jp',
@@ -1005,12 +1007,10 @@ export const SONGS_DATA = [
    youtubeId: '',
    youtubeUrl: '',
    unitMembers: [],
-   note: ''
+   note: 'Original ref: Birthday Wish'
  },
  // =========================================
  // ④ DIGITAL SINGLE（別バージョン＆専用曲）
- // ※ Young, Dumb, Stupid / Roller Coaster / Soñar (Breaker) / High Horse は
- //   SINGLE / EP 側で categories に 'DIGITAL SINGLE' を保持
  // =========================================
  {
    id: 'sonar-spanish-ver',
@@ -1122,8 +1122,6 @@ export const SONGS_DATA = [
  },
  // =========================================
  // ⑥ COLLABORATION
- // ※ TIC TIC (feat. Pabllo Vittar) / Caution (feat. Anderson .Paak) は
- //   categories に 'COLLABORATION' を保持
  // =========================================
  {
    id: 'like-magic',
@@ -1182,7 +1180,7 @@ export const SONGS_DATA = [
    category: 'COVER SONG',
    categories: ['COVER SONG'],
    kind: 'COVER SONG',
-   durationSec: 192,
+   durationSec: 0,
    youtubeId: 'oiSmwzPZOOo',
    youtubeUrl: 'https://youtu.be/oiSmwzPZOOo?si=6i10P0sOQYeVvc3X',
    unitMembers: [],
